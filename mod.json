@@ -1,0 +1,16 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"win": "2.2081",
+		"mac": "2.2081"
+	},
+	"id": "sukirane.better_fullscreen",
+	"name": "Better Fullscreen",
+	"version": "v1.0.0",
+	"developer": "Sukirane",
+	"description": "Makes enabling fullscreen in GD easier!",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"tags": ["universal", "offline", "interface", "utility"]
+}
